@@ -1,0 +1,50 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "brag-output-2026-10-31-014505/work/stage.html"
+        ],
+        "createdAt": "2026-10-30T20:29:52.826Z",
+        "reason": "Claude: the flagged div is the app window, which bleeds off the bottom of the 1080p video frame on purpose; rendered frames show no cramped text"
+      },
+      {
+        "rule": "buried-raster",
+        "value": "*",
+        "files": [
+          "brag-output-2026-10-31-014505/work/stage.html"
+        ],
+        "createdAt": "2026-10-30T20:29:52.841Z",
+        "reason": "Claude: #sheet starts at opacity 0 and is animated to 0.26 by Stage.tick; the drawing is visible in brag.jpg, so it is not buried"
+      },
+      {
+        "rule": "overused-font",
+        "value": "inter",
+        "files": [
+          "brag-output-2026-10-31-014505/work/stage.html"
+        ],
+        "createdAt": "2026-10-30T20:29:52.854Z",
+        "reason": "Claude: DESIGN.md line 70 sets Inter as the product font and the video must match the DrawingOps UI"
+      },
+      {
+        "rule": "overused-font",
+        "value": "inter",
+        "createdAt": "2026-10-31T09:02:51.254Z",
+        "reason": "Claude triage: Inter is DrawingOps' own product typeface (demo/assets/fonts, DESIGN.md); the walkthrough video must match the product"
+      },
+      {
+        "rule": "buried-raster",
+        "value": "*",
+        "files": [
+          "brag-output-2026-10-31-walkthrough/work/stage.html"
+        ],
+        "createdAt": "2026-10-31T09:02:51.303Z",
+        "reason": "Claude triage: #sheet starts at opacity 0 because the stage animates it; it shows at 8-14% as an intended drawing-grid texture, confirmed in rendered frames"
+      }
+    ]
+  }
+}
